@@ -60,38 +60,7 @@ Baragasta is a strategic two-player board game inspired by traditional Indian bo
 
 ---
 
-## Project Structure
 
-```text
-src/
-│
-├── components/
-│   ├── Header.jsx
-│   ├── Footer.jsx
-│   ├── HeroSection.jsx
-│   ├── Menu.jsx
-│   ├── PawnStack.jsx
-│   ├── RollArea.jsx
-│   └── RollButton.jsx
-│
-├── pages/
-│   ├── Home.jsx
-│   └── GameBoard.jsx
-│
-├── styles/
-│   ├── Header.css
-│   ├── Footer.css
-│   ├── HeroSection.css
-│   ├── Menu.css
-│   ├── Home.css
-│   ├── GameBoard.css
-│   └── App.css
-│
-├── App.jsx
-└── main.jsx
-```
-
----
 
 ## Getting Started
 
