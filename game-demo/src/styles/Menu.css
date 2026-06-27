@@ -1,0 +1,24 @@
+.menu {
+  position: absolute;
+  top: 100px;
+  left: 30px;
+  background-color: #1b1b1b;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  margin: 15px 0;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu li:hover {
+  color: gold;
+}
